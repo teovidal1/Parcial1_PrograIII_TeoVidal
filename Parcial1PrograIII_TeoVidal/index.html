@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parcial 1 - Progra III - Teo Vidal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+        <header>
+            <nav id="mainHeader">
+                <div class="header-inner">
+                    <div class="brand">Frutería</div>
+                    <div class="header-controls">
+                        <label for="barraBusqueda" class="sr-only"></label>
+                        <input id="barraBusqueda" type="text" placeholder="Buscar...">
+                    </div>
+                    <div class="header-right">
+                        <span id="alumnoNombre" class="alumno-nombre"></span>
+                        <span id="cartCount" class="cart-count">CONTADOR CARRITO: 0</span>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+    <main>
+        <section class="productos-header">
+            <h2>El doble sentido</h2> <!-- Profe este lo tenes que conocer, es de capusotto -->
+            <div class="controls">
+                <div class="orden-buttons">
+                    <button id="ordenNombre" type="button">Ordenar por nombre</button>
+                    <button id="ordenPrecio" type="button">Ordenar por precio</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="contenedorFrutas" class="productos"></section>
+
+        <section id="seccionCarrito" class="carrito">
+            <h2>Carrito</h2>
+            <ul id="contenedorCarrito"></ul>
+            <div class="carrito-actions">
+                <button id="vaciarCarrito" type="button">Vaciar Carrito</button>
+                <p class="total">Total: $<span id="totalCarrito">0</span></p>
+            </div>
+        </section>
+    </main>
+
+    <script src="main.js" defer></script>
+</body>
+</html>
